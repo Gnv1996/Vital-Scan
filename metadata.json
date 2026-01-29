@@ -1,0 +1,7 @@
+{
+  "name": "VitalScan",
+  "description": "Real-time remote photoplethysmography assistant using Gemini Vision to estimate Heart Rate, SpO2, and Respiratory Rate from video frames.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
